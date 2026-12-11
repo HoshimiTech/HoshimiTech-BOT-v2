@@ -11,7 +11,7 @@ https://qiita.com/gaato/items/55b32bc4777905ac162a
 # インストール
 
 ```
-npm i discord.js qrcode @distube/ytsr mongoose
+npm i discord.js qrcode @distube/ytdl-core mongoose
 npm i --save-dev dotenv fs
 ```
 

@@ -26,7 +26,7 @@
 	"dependencies": {
 		"@discordjs/opus": "^0.11.0",
 		"@discordjs/voice": "^0.19.2",
-		"@distube/ytsr": "^2.0.4",
+		"@distube/ytdl-core": "^5.2.3",
 		"@sentry/node": "^11.26.0",
 		"@snazzah/davey": "^0.2.0",
 		"7zip-min": "^3.0.3",
