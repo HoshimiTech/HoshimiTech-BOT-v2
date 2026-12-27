@@ -39,7 +39,7 @@
 		"twemoji-parser": "^14.0.0"
 	},
 	"overrides": {
-		"@discordjs/node-pre-gyp": "npm:@hoshimikan6490/node-pre-gyp@0.1.0"
+		"@discordjs/node-pre-gyp": "npm:@hoshimikan6490/node-pre-gyp@0.1.2"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
